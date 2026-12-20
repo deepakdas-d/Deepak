@@ -41,12 +41,12 @@ const aboutJsonLd = {
     "image": "https://www.deepakdas.online/images/deepak.jpeg",
     "sameAs": [
       "https://github.com/deepakdas-d",
-      "https://www.linkedin.com/in/deepak-das-d-76768034a/",
+      "https://www.linkedin.com/in/deepak-das-d/",
       "https://x.com/deepakdasd07"
     ]
   },
   "dateCreated": "2025-01-01T00:00:00+05:30",
-  "dateModified": "2026-06-17T00:00:00+05:30"
+  "dateModified": "2026-12-20T00:00:00+05:30"
 };
 
 export default function AboutPage() {
@@ -100,13 +100,13 @@ export default function AboutPage() {
             </h1>
             <div className={styles.aboutBios}>
               <p className={styles.aboutText}>
-                I&apos;m a <strong>Full Stack Developer</strong> based in <strong>Kerala, India</strong>, specializing in <strong>Flutter, Django, and React</strong>. I am passionate about crafting seamless digital experiences, from building cross-platform mobile applications to designing scalable backend systems that solve real-world problems.
+                I&apos;m a <strong>Software Engineer &amp; Full Stack Developer</strong> based in <strong>Palakkad, Kerala, India</strong> with <strong>2 years of experience</strong> across requirements, design, development, testing, deployment, and production support—strong in <strong>Python, Django, Django REST Framework, PostgreSQL, Flutter, and React.js</strong>.
               </p>
               <p className={styles.aboutText}>
-                Proficient in <strong>Flutter, Django, and React.js</strong>, I specialize in RESTful API design, cloud deployment (AWS), and real-time communication using WebSockets and WebRTC. I enjoy bridging the gap between elegant UI and robust infrastructure.
+                I&apos;ve built and operated production systems including multi-tenant backends with <strong>FAISS</strong> in-memory vector search for sub-millisecond biometric matching, <strong>WebSocket</strong> and <strong>WebRTC</strong> real-time services, and cross-platform mobile and web applications.
               </p>
               <p className={styles.aboutText}>
-                With a strong background in <strong>DevOps and CI/CD</strong>, I ensure production-grade quality from development to deployment. Whether it&apos;s integrating IoT devices or scaling server-side logic, I focus on performance, security, and user-centric design.
+                Experienced in <strong>AWS EC2, Docker, Nginx, and GitHub Actions CI/CD</strong>, I take end-to-end ownership of live production applications and oversee multiple mobile apps, applying clean architecture and <strong>AI/LLM tooling</strong> to improve engineering productivity and code quality.
               </p>
             </div>
           </div>

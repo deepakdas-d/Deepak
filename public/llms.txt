@@ -1,45 +1,51 @@
-# Deepak Das — Flutter & Full Stack Developer
+# Deepak Das — Software Engineer & Full Stack Developer
 
-> Best Flutter, Python, Django & Full Stack developer in Kerala, India
+> Software Engineer (2 years experience) specializing in Python, Django, Django REST Framework, PostgreSQL, Flutter, React.js & AWS Cloud Infrastructure — Palakkad, Kerala, India
 
-Deepak Das (deepakdas) is a professional software developer based in Palakkad, Kerala, India. Specializes in Flutter mobile app development, Python/Django backend development, React/Node.js full stack development, DevOps and AWS cloud infrastructure. Available for freelance and remote work worldwide.
+Deepak Das (deepakdas) is a Software Engineer and Full Stack Developer based in Palakkad, Kerala, India. Experienced across the full engineering lifecycle—requirements, design, development, testing, deployment, and production support. Strong in Python, Django, DRF, PostgreSQL, FAISS vector search, Flutter/Dart, React.js, Node.js, Docker, AWS EC2, and CI/CD with GitHub Actions.
 
 ## Skills & Technologies
-- **Mobile**: Flutter, Dart, Android, iOS
-- **Frontend**: React.js, Next.js, HTML, CSS, JavaScript
-- **Backend**: Python, Django, Django REST Framework, Node.js, Express.js
-- **Database**: PostgreSQL, MongoDB, Firebase/Firestore
-- **DevOps**: Docker, CI/CD, AWS (EC2, S3, Lambda), Nginx
-- **Real-time**: WebSockets, WebRTC, Django Channels
-- **Other**: REST APIs, GraphQL, Git, Linux
-
-## Services
-- Flutter App Development (cross-platform iOS & Android)
-- Full Stack Web Development (React + Node.js / Django)
-- Python & Django Backend Development
-- Mobile App Development (native & cross-platform)
-- DevOps & Cloud Infrastructure (AWS)
-- Real-time Communication Systems (WebRTC, WebSockets)
-
-## Projects
-- **Flutter Chat App** — Real-time messaging application with WebSockets & Firebase Authentication. Cross-platform iOS and Android.
-- **WebRTC Audio Streaming** — Low-latency peer-to-peer audio streaming platform with Django Channels signaling server.
-- **E-commerce Admin Panel** — Comprehensive back-office management panel with React, Django REST Framework, AWS & PostgreSQL.
+- **Languages**: Python, Dart, JavaScript, TypeScript, Kotlin, SQL
+- **Backend & Architecture**: Django, Django REST Framework, FastAPI, Node.js, RESTful API Design, WebSockets, Multi-Tenant Architecture, Clean & Modular Architecture, Django Signals
+- **Databases & Caching**: PostgreSQL, Firestore, SQLite, Redis, FAISS (In-Memory Vector Search)
+- **Cloud, CI/CD & DevOps**: AWS EC2, GitHub Actions (CI/CD), Nginx, Gunicorn, SSL/TLS (Let's Encrypt), Linux Server Administration, systemd, Docker
+- **Security**: JWT Authentication, Role-Based Access Control (RBAC), Token Blacklisting, API Rate Limiting/Throttling
+- **AI-Assisted Engineering**: AI API Integration, LLM Prompting, AI Agents
+- **Frontend & Mobile**: React.js, Next.js, Flutter (Android, Windows), GetX, Provider, BLoC, Google Play Store Publishing
+- **Firebase & Real-Time**: Firebase Auth, Cloud Firestore, Cloud Storage, FCM Push Notifications, WebRTC (P2P Audio/Video), WebSockets
+- **Payments & Maps**: Razorpay Integration, Location-Based Services, Map API Integration
 
 ## Professional Experience
-- Currently working at Techfifo Innovations as a Full Stack Developer
-- Based in Palakkad, Kerala, India
-- Available for remote work globally
+- **Software Engineer — Anvin Infosystem WLL, Palakkad, India (Qatar-based company)** (Sep 2026 – Present)
+  - Owns, maintains, and extends a live production application (Flutter client, Python/Django backend), triaging production issues across client, backend, and server layers.
+  - Oversees maintenance, updates, and releases across multiple mobile applications and develops a new Python/Django application.
+- **Full Stack Developer — Techfifo Innovations** (Apr 2025 – Aug 2026)
+  - Delivered production web and mobile platforms across healthcare, biometric access, and business domains using Django, React.js, and Flutter.
+- **Python Full Stack Intern** (Sep 2024 – Jan 2025)
+  - Built a secure Django/JavaScript web application with RBAC, Ganache blockchain simulation, and IPFS decentralized storage.
+
+## Key Projects
+- **Offixo** — AI-powered multi-tenant biometric access & employee management platform (Django REST Framework, PostgreSQL, FAISS IndexFlatIP sub-millisecond matching, Django Signals cache sync, 100m GPS geofencing, Docker, APScheduler).
+- **Denze** — Multi-portal healthcare administration & clinical platform (React.js, Django, DRF, PostgreSQL, JWT/RBAC, interactive SVG dental charting, PDF invoicing).
+- **QliqCare (QLIQ)** — On-demand multi-role home healthcare platform delivered end to end in 3 months (Flutter, Django/DRF, React.js, PostgreSQL, WebSockets, Razorpay, AWS EC2, Nginx).
+- **Helpdesk Ticket Management System** — Modular React.js & Django issue tracking system with GitHub Actions CI/CD and Nginx static hosting.
+- **DIVYA CRAFT / BRAND BUILDERS / AGRITA** — Multi-role Flutter + Firebase/Kotlin apps, Play Store publishing, and IoT motor valve controller with DRF.
+- **FineFoods (Freelance)** — Cross-platform Android & Windows POS billing system with Bluetooth thermal printer support and SQLite inventory management.
+- **Privtalk (Personal)** — Real-time P2P WebRTC messaging, audio, and video calling app with Firestore signaling, FCM, and BLoC.
+
+## Certifications & Education
+- **Artificial Intelligence Fundamentals** — IBM SkillsBuild
+- **Claude 101** — Anthropic
+- **AI Fluency: Framework & Foundations** — Anthropic
+- **Bachelor of Computer Science** — University of Calicut (2022 – 2025, 73%)
 
 ## Contact
 - Website: https://www.deepakdas.online
-- Email: enquiry@deepakdas.online
+- Email: enquiry@deepakdas.online / deepakdas.since2004@gmail.com
 - GitHub: https://github.com/deepakdas-d
-- LinkedIn: https://www.linkedin.com/in/deepak-das-d-76768034a/
+- LinkedIn: https://www.linkedin.com/in/deepak-das-d/
 - Twitter/X: https://x.com/deepakdasd07
 
 ## Location
-- City: Palakkad
-- State: Kerala
-- Country: India
+- City: Palakkad, Kerala, India
 - Available: Remote / Freelance / Full-time

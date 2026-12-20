@@ -110,14 +110,15 @@ const jsonLd = {
         "https://x.com/deepakdasd07"
       ],
       "knowsAbout": [
-        "Flutter", "Dart", "React", "Node.js", "Next.js",
-        "Android", "iOS", "Python", "Django", "DevOps", "Docker",
-        "CI/CD", "Firebase", "REST APIs", "PostgreSQL", "MongoDB",
-        "AWS", "WebSockets", "WebRTC"
+        "Python", "Django", "Django REST Framework", "FastAPI", "PostgreSQL",
+        "Redis", "FAISS", "Flutter", "Dart", "React", "Node.js", "Next.js",
+        "TypeScript", "Kotlin", "Android", "iOS", "DevOps", "Docker",
+        "CI/CD", "GitHub Actions", "Firebase", "REST APIs", "Multi-Tenant Architecture",
+        "RBAC", "AWS", "Nginx", "WebSockets", "WebRTC", "AI API Integration"
       ],
       "worksFor": {
         "@type": "Organization",
-        "name": "Techfifo Innovations"
+        "name": "Anvin Infosystem WLL"
       }
     },
     {
@@ -125,7 +126,7 @@ const jsonLd = {
       "@id": "https://www.deepakdas.online/#profilepage",
       "mainEntity": { "@id": "https://www.deepakdas.online/#person" },
       "dateCreated": "2025-01-01T00:00:00+05:30",
-      "dateModified": "2026-06-17T00:00:00+05:30"
+      "dateModified": "2026-12-20T00:00:00+05:30"
     },
     {
       "@type": "ProfessionalService",

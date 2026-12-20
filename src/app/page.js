@@ -150,7 +150,7 @@ export default function Home() {
             links: [
               { label: "Email Me", ariaLabel: "Email us", href: "mailto:enquiry@deepakdas.online" },
               { label: "GitHub", ariaLabel: "GitHub", href: "https://github.com/deepakdas-d" },
-              { label: "LinkedIn", ariaLabel: "LinkedIn", href: "https://www.linkedin.com/in/deepak-das-d-76768034a/" }
+              { label: "LinkedIn", ariaLabel: "LinkedIn", href: "https://www.linkedin.com/in/deepak-das-d/" }
             ]
           }
         ]}
@@ -238,13 +238,13 @@ export default function Home() {
               </h2>
               <div className={styles.aboutBios}>
                 <p className={styles.aboutText}>
-                  I am a <strong>Full Stack developer</strong> from <strong>Kerala, India</strong>, specializing in <strong>Flutter, Django, and React</strong>. I am passionate about crafting seamless digital experiences, from building cross-platform mobile applications to designing scalable backend systems that solve real-world problems.
+                  I am a <strong>Software Engineer &amp; Full Stack Developer</strong> from <strong>Kerala, India</strong> with <strong>2 years of experience</strong> across the full engineering lifecycle—specializing in <strong>Python, Django, Django REST Framework, PostgreSQL, Flutter, and React.js</strong>.
                 </p>
                 <p className={styles.aboutText}>
-                  As a <strong>Remote Developer</strong> and tech enthusiast based near <strong>Kochi</strong>, I specialize in RESTful API design, cloud deployment (AWS), and real-time communication using WebSockets and WebRTC. I enjoy bridging the gap between elegant UI and robust infrastructure.
+                  I build and operate production systems including multi-tenant backends with <strong>FAISS</strong> in-memory vector search for sub-millisecond biometric matching, <strong>WebSocket</strong> &amp; <strong>WebRTC</strong> real-time services, and role-based web and mobile platforms.
                 </p>
                 <p className={styles.aboutText}>
-                  With a strong background in <strong>DevOps and CI/CD</strong>, I ensure production-grade quality from development to deployment. Whether it&apos;s integrating IoT devices or scaling server-side logic, I focus on performance, security, and user-centric design.
+                  With hands-on experience in <strong>AWS EC2, Docker, Nginx, and GitHub Actions CI/CD</strong>, I take end-to-end ownership of live production applications—from clean architecture and debugging across application and infrastructure layers to applying <strong>AI and LLM tooling</strong> for better engineering quality.
                 </p>
               </div>
             </div>
@@ -306,7 +306,7 @@ export default function Home() {
           <div className={styles.footerLinks} style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
             <a href="mailto:enquiry@deepakdas.online" aria-label="Email" style={{ fontSize: '1.25rem' }}><FiMail /></a>
             <a href="https://github.com/deepakdas-d" target="_blank" rel="noopener noreferrer" aria-label="GitHub" style={{ fontSize: '1.25rem' }}><FiGithub /></a>
-            <a href="https://www.linkedin.com/in/deepak-das-d-76768034a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" style={{ fontSize: '1.25rem' }}><FiLinkedin /></a>
+            <a href="https://www.linkedin.com/in/deepak-das-d/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" style={{ fontSize: '1.25rem' }}><FiLinkedin /></a>
           </div>
         </footer>
       </SectionReveal>

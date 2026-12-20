@@ -6,19 +6,19 @@ export default function sitemap() {
   const staticRoutes = [
     {
       url: baseUrl,
-      lastModified: new Date('2026-06-17'),
+      lastModified: new Date('2026-12-20'),
       changeFrequency: 'weekly',
       priority: 1,
     },
     {
       url: `${baseUrl}/about`,
-      lastModified: new Date('2026-06-17'),
+      lastModified: new Date('2026-12-20'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/projects`,
-      lastModified: new Date('2026-06-17'),
+      lastModified: new Date('2026-12-20'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -30,7 +30,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resume`,
-      lastModified: new Date('2026-06-17'),
+      lastModified: new Date('2026-12-20'),
       changeFrequency: 'monthly',
       priority: 0.7,
     },
